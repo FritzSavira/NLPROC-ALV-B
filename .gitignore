@@ -29,6 +29,8 @@ uv.lock
 # Gemini
 gemini-models.ipynb
 
+# VS Code
+.vscode/settings.json
 
 # Pandas Cheat-Sheet
 Pandas_DataFrame_Notes.pdf
