@@ -10,6 +10,7 @@ desktop.ini
 # Vorlesungs-Skripte
 NLPROC-ALV-B-*.pdf
 NLPROC-ALV-B-*.xlsx
+NLPROC-ALV-B-*.ipynb
 Intro-NLP-*.pdf
 
 # TIGER-Korpus (228 MB, über GitHub-Limit; Download: https://www.ims.uni-stuttgart.de/en/research/resources/corpora/tiger/)
