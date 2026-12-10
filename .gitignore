@@ -40,3 +40,6 @@ Pandas_DataFrame_Notes.pdf
 
 # Word2Vec-Modell (704 MB, über GitHub-Limit)
 /assignment-08/german.model
+
+# Python-Zwischenspeicher
+__pycache__/
